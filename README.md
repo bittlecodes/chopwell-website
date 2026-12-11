@@ -44,3 +44,9 @@ SITE_URL=https://YOUR-USERNAME.github.io BASE_PATH=/chopwell-website npm run bui
 The site works locally without these variables. Set real URLs, identity, and the final domain before launch. Publishing and search engine indexing are separate from this local first pass.
 
 Built using [Starlight component overrides](https://starlight.astro.build/guides/overriding-components/) and [custom CSS](https://starlight.astro.build/guides/css-and-tailwind/).
+
+## GitHub Pages deployment
+
+The repository is `bittlecodes/chopwell-website`. The Pages workflow builds with the correct site URL and repository base path on every push to `main`. In GitHub repository Settings → Pages, set Source to **GitHub Actions**.
+
+Public website: https://bittlecodes.github.io/chopwell-website/
