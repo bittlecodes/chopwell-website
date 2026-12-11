@@ -1,0 +1,5 @@
+---
+import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+const home = Astro.locals.starlightRoute.id === '';
+---
+{home ? <slot /> : <Default><slot /></Default>}
